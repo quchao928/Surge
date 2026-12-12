@@ -16,6 +16,8 @@
 ^https:\/\/(www|m)\.baidu.com.*?(wd|word)=db(\+|%20)([^&]+).* shortcuts://x-callback-url/run-shortcut?name=URL%20Rewrite&input=text&text=db,$4 302
 # ve:V2EX
 ^https:\/\/(www|m)\.baidu.com.*?(wd|word)=ve(\+|%20)([^&]+).* shortcuts://x-callback-url/run-shortcut?name=URL%20Rewrite&input=text&text=ve,$4 302
+# ve:VEX
+^https:\/\/(www|m)\.baidu.com.*?(wd|word)=ve(\+|%20)([^&]+).* shortcuts://x-callback-url/run-shortcut?name=URL%20Rewrite&input=text&text=vex,$4 302
 # yt:YouTube
 ^https:\/\/(www|m)\.baidu.com.*?(wd|word)=yt(\+|%20)([^&]+).* shortcuts://x-callback-url/run-shortcut?name=URL%20Rewrite&input=text&text=yt,$4 302
 # bl:哔哩哔哩
