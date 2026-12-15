@@ -1,16 +1,8 @@
 # Gmail
 DOMAIN,imap.gmail.com
 
-# Plex
-DOMAIN,v4.plex.tv
-DOMAIN-SUFFIX,plex.com
-DOMAIN-SUFFIX,plex.services
-DOMAIN-SUFFIX,plex.tv
-DOMAIN-SUFFIX,plexapp.com
-DOMAIN-SUFFIX,plex.direct
-
 # SNTP 订阅
-DOMAIN-SUFFIX,sntp.me
+# DOMAIN-SUFFIX,sntp.me
 
 # SNTP Std
 DOMAIN,std.cn2gias.uk
