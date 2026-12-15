@@ -1,5 +1,5 @@
 # Gmail
-DOMAIN,imap.gmail.com
+# DOMAIN,imap.gmail.com
 
 # SNTP 订阅
 # DOMAIN-SUFFIX,sntp.me
